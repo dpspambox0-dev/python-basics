@@ -4,4 +4,3 @@
 
 fav_game = "Hollow Knight"
 print(f"my fav game is {fav_game}")
-
