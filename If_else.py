@@ -37,3 +37,13 @@ dt=datetime.datetime.now()
 print("datetime class ", dt)
 
 print(calendar.month(apples.year, apples.month))
+
+
+
+secret = 50
+if secret == 100:
+    print("Excellent")
+elif secret < 75:
+    print ("Awesome")
+else:
+    print ('Super')
