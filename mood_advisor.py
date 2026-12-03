@@ -45,7 +45,7 @@ apples = datetime.datetime.now()
 today = apples.strftime("%A %B %d %Y at %I %M %p")
 
 print("DAILY MOOD SUMMARY")
-print("name: ", name)
+print("Name: ", name)
 print("your mood comment is: ", mood_comment)
 print("your energy level is: ", energy)
 print("time", today)
