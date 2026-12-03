@@ -1,0 +1,72 @@
+import datetime
+now = datetime.datetime.now()
+
+
+print(now.strftime("%A"))
+# Thursday
+
+print(now.strftime("%a"))
+# Thu
+
+print(now.strftime("%w"))
+# 4
+
+print(now.strftime("%B"))
+# December
+
+print(now.strftime("%b"))
+# Dec
+
+print(now.strftime("%m"))
+# 12
+
+print(now.strftime("%d"))
+# 03
+
+print(now.strftime("%Y"))
+# 2026
+
+print(now.strftime("%y"))
+# 26
+
+print(now.strftime("%j"))
+# 337
+
+print(now.strftime("%H"))
+# 16
+
+print(now.strftime("%I"))
+# 04
+
+print(now.strftime("%M"))
+# 02
+
+print(now.strftime("%S"))
+# 15
+
+print(now.strftime("%p"))
+# PM
+
+print(now.strftime("%c"))
+# Thu Dec  3 16:02:15 2026
+
+print(now.strftime("%x"))
+# 12/03/26
+
+print(now.strftime("%X"))
+# 16:02:15
+
+print(now.strftime("%A, %B %d, %Y"))
+# Thursday, December 03, 2026
+
+print(now.strftime("%m/%d/%Y"))
+# 12/03/2026
+
+print(now.strftime("%I:%M %p"))
+# 04:02 PM
+
+print(now.strftime("%A at %I:%M %p"))
+# Thursday at 04:02 PM
+
+print(now.strftime("%B %d"))
+# December 03
