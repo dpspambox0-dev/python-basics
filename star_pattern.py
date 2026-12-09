@@ -1,5 +1,5 @@
 star = "⋆"
-num_row = int(input("how many rows of stars do you want"))
+num_row = int(input("How many rows of stars do you want"))
 stars_printed = 0 
 
 while stars_printed < num_row:
