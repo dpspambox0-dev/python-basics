@@ -10,7 +10,7 @@ for number in range(0,51,5):
 
 
 student = ["Deven", "Timothy", "Bob"]
-classes = ["Social Studies", "Math", "Science"]
+classes = ["social Studies", "Math", "Science"]
 possible_time = ["7:00", "8:00", "10:00"]
 
 for i in student:
