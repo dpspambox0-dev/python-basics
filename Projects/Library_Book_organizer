@@ -1,0 +1,78 @@
+import random #googled this to use for my code 
+books = ["Harry Potter", "Percy Jackson", "The Maze Runner", "Michael Vey", "Scythe", "The Hunger Games"]
+#unique_code = {"Harry Potter": 4821,"Percy Jackson": 7392,"The Maze Runner": 1568,"Michael Vey": 9043,"Scythe": 6271,"The Hunger Games": 3159}
+uni_code ={}
+for i in books:
+    uni_code[i]=random.randint(1000,9999)
+
+print(books)
+print(uni_code)
+
+
+def add_book(book_added):
+    if book_added not in books:
+        books.append(book_added)
+        uni_code[book_added]=random.randint(1000,9999)
+        print("Book added successfully")
+    else:
+        print("Book is already in the database")
+
+
+def remove_book(book_removed):
+    if book_removed in books:
+        books.remove(book_removed)
+        del uni_code[book_removed]
+        print("Book removed successfully")
+    else:
+        print("Book not found")
+
+
+def search_book(book_search):
+    if book_search in books:
+        print(book_search, "Code:", uni_code[book_search])
+    else:
+        print("Book not found")
+
+
+def display_books():
+    print(books)
+    print(uni_code)
+
+
+def sort_books():
+    books.sort()
+    print(books)
+
+
+while True:
+    print("------OPTIONS------\n"
+          "(1) Add Book\n"
+          "(2) Remove Book\n"
+          "(3) Search Book\n"
+          "(4) Display All Books\n"
+          "(5) Sort Books\n"
+          "(6) Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "1":
+        add_book(input("What book would you like to add "))
+
+    elif choice == "2":
+        remove_book(input("What book would you like to remove "))
+
+    elif choice == "3":
+        search_book(input("What book would you like to search for "))
+
+    elif choice == "4":
+        display_books()
+
+    elif choice == "5":
+        sort_books()
+
+    elif choice == "6":
+        print("Goodbye!")
+        break
+
+    else:
+        print("that option does not exist")
