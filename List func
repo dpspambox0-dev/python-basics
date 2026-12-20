@@ -1,0 +1,5 @@
+score = [1,2,3,4,5]
+
+score.append(6) #adds at the end 
+score.remove(6) #removes the valuye you specify 
+score.sort() #sorts it from asscending value
